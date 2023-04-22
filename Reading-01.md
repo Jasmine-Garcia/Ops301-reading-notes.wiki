@@ -7,7 +7,7 @@
 
 ### 2. List the 7 layers of the OSI model and what each one is responsible for.
 
-- ### **Layer 1- Physical Layer:** This layer is responsible for the physical connection between devices. Some of its functions include bit synchronization (provides a click that is in charge of both the sender and receiver at the bit level), bit rate control (provides the transmissions rate in the number of bits per second), physical topologies (provides specifications on the different devices and nodes arranged in a network, and transmission mode (provides defining on how the data flows between to connected devices. 
+- **Layer 1- Physical Layer:** This layer is responsible for the physical connection between devices. Some of its functions include bit synchronization (provides a click that is in charge of both the sender and receiver at the bit level), bit rate control (provides the transmissions rate in the number of bits per second), physical topologies (provides specifications on the different devices and nodes arranged in a network, and transmission mode (provides defining on how the data flows between to connected devices. 
 
 - **Examples:** Hub, Repeater, Modem, and Cables are Physical Layer devices. 
 
