@@ -39,9 +39,9 @@ This layer establishes the connection, maintenance of sessions, and authenticati
 
 This layer is also called the Translation layer. The data from the application layer is extracted here and manipulated as per the required format to transmit over the network. Its functions include translation (for example, ASCII to EBCDIC), Encryption/ Decryption (data encryption translates the data into another form or code, and Compression (reduces the number of bits that need to be transmitted on the network).
 
-### **Layer 7:**
+### **Layer 7: Application Layer:** 
 
-Application Layer:** This layer is at the very top of the OSI Reference Model stack of layers, we find the Application layer which is implemented by the network applications. These applications produce the data, which has to be transferred over the network. Its functions include: Network Virtual Terminal, FTAM- File transfer access and management, Mail Services, and Directory Services
+This layer is at the very top of the OSI Reference Model stack of layers, we find the Application layer which is implemented by the network applications. These applications produce the data, which has to be transferred over the network. Its functions include: Network Virtual Terminal, FTAM- File transfer access and management, Mail Services, and Directory Services
 
 ### 3. Distinguish which layers are the “hardware layers”, and which layers are the “software layers”. What does that even mean?
 - I think the hardware layers include the physical layer and data link layer while the software layers include the rest of the layers in the OSI model. If I'm understanding correctly, the hardware layers include those that utilize hardware directly while the software layers are the laters that include the use of the network, and OS.
@@ -66,7 +66,9 @@ Application Layer:** This layer is at the very top of the OSI Reference Model st
 
 - **Visualization:** Wireshark, like any good packet sniffer, allows you to dive right into the very middle of a network packet. It also allows you to visualize entire conversations and network streams.
 
-### **SUMMARY:** Overall, I think these topics are important to the materials we will discuss in this class because in order to be able to troubleshoot a network, we'll need to know the network inside and out.
+### **SUMMARY:** 
+
+Overall, I think these topics are important to the materials we will discuss in this class because in order to be able to troubleshoot a network, we'll need to know the network inside and out.
 
 ## Things I want to know more about:
 - How to troubleshoot utilizing the information we talked about. 
