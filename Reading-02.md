@@ -31,9 +31,9 @@ UDP doesn’t have any error checking but tends to be faster. Live streaming and
 
 ### **List and describe the ports used for the following:**
 
-- Telnet: It sends this information across the network without any type of encryption. It is sent in the clear from one side of the network to the other.
+- **Telnet:** It sends this information across the network without any type of encryption. It is sent in the clear from one side of the network to the other.
 
-- SSH (Secure Shell):** This is a more secure protocol that is also referred to as Secure Shell which communicates over TCP port 22. 
+- **SSH (Secure Shell):** This is a more secure protocol that is also referred to as Secure Shell which communicates over TCP port 22. 
 
 - **DNS (Domain Name Server:** This turns domain names into IP addresses. 
 
