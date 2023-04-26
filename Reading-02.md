@@ -19,7 +19,7 @@
   2. Closed, Not Listening: The computer responds that “This port is currently in use and unavailable at this time.”
   3. Filtered, Dropped, Blocked: The computer doesn’t even bother to respond.
 
-### **What is the difference between TCP and UDP?*
+### **What is the difference between TCP and UDP?**
 TCP sends each packet in order, complete with error checking, verification, and a 3-way handshake to confirm each packet is successful.
 
 UDP doesn’t have any error checking but tends to be faster. Live streaming and online video games often use UDP for this reason. UDP is a connectionless protocol, so programs that use UDP just send the data – and if you miss a packet, you will never get it again.
