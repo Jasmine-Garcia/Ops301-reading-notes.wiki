@@ -27,14 +27,23 @@ UDP doesn’t have any error checking but tends to be faster. Live streaming and
 ### **Non-question notes:**
 - **Cyber Kill Chain:** The cyber kill chain is a series of steps that trace stages of a cyberattack from the early reconnaissance stages to the exfiltration of data. The kill chain helps us understand and combat ransomware, security breaches, and advanced persistent attacks (APTs).
 
-# *Common Ports – N10-008 CompTIA Network+ : 1.5*
+# *Reading: Common Ports – N10-008 CompTIA Network+ : 1.5*
 
-### **List and describe the ports used for the following:**
-- Telnet
-- SSH
-- DNS
-- SMTP
-- HTTP
-- HTTPS
-- RDP
-- Ping
+### **List and describe the ports used for the following:*
+- Telnet: It sends this information across the network without any type of encryption. It is sent in the clear from one side of the network to the other.
+
+- SSH (Secure Shell):** This is a more secure protocol that is also referred to as Secure Shell which communicates over TCP port 22. 
+
+- **DNS (Domain Name Server:** This turns domain names into IP addresses. 
+
+- **SMTP (Simple Mail Transfer Protocol):** This is used to send and receive mail. 
+
+- **HTTP (Hyper Text Transfer Protocol)** This protocol is used on the web and helps navigate from one page to another. 
+
+- **HTTPS (Hyper Text Transfer Protocol Secure):** The same as above but securely!
+
+- **RDP (Remote Desktop Protocol):** This is a way for network communication to securely work and helps network admins to remotely diagnose issues. 
+
+- **Ping**: This allows us to send a signal to another machine. 
+
+### **SUMMARY:** This is important to the module we are currently reviewing because we'll be needing to utilize these ports within our labs and in the future when we're working in the real world. 
