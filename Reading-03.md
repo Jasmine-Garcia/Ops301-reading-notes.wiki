@@ -31,4 +31,4 @@
 - **Example:** it may include public-facing websites or other resources accessible via the internet. You want to separate things that the public can access from your local area network (LAN) and internal data that needs to be protected.
 
 ### **Cameras, ID card scanners, locked doors, and biometrics are just a few examples of what type of security?**
--Traditional Physical Security
+- Traditional Physical Security
