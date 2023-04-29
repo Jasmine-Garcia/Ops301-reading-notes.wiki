@@ -18,7 +18,7 @@
 ### **How many IP addresses are in the CIDR block 10.0.0.0/24?**
 -  256 IP addresses.
 
-# *What Is Network Segmentation and Why It Matters?*
+# *Reading: What Is Network Segmentation and Why It Matters?*
 
 ### **In your own words, describe network segmentation:** 
 - This means that the network is split up by tools like bridges, switches, and routers. 
