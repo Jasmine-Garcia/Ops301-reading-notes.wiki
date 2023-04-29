@@ -33,4 +33,5 @@
 ### **Cameras, ID card scanners, locked doors, and biometrics are just a few examples of what type of security?**
 - Traditional Physical Security
 
-### **Summary:** Network segmentation is important to this module because it's going to be a big part of being able to secure our network or our employer's network when we might be working in he field because I think the most important aspect is prevention. 
+### **Summary:** 
+- Network segmentation is important to this module because it's going to be a big part of being able to secure our network or our employer's network when we might be working in he field because I think the most important aspect is prevention. 
