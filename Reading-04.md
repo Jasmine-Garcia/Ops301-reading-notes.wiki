@@ -19,6 +19,7 @@ The Promiscuous mode can be used not only for the Bridged network mode, but also
 - This allows Internet traffic to flow to a certain computer or application more quickly and efficiently. 
 
 ### Non-Question Notes:
+- I never exactly paid attention to the adapter part when setting up a new server in the virtual box but it looks like the default one has been: Intel PRO/1000 MT Desktop (82540EM) which according to the article works perfectly with Windows Vista and newer Windows versions. Most Linux distributions support this adapter as well.
 
 - You can edit VirtualBox network settings in the command line if you're unable to use the GUI or don't want to use it
 
