@@ -30,6 +30,8 @@ The Promiscuous mode can be used not only for the Bridged network mode, but also
 - The main difference between NAT and NAT network is that NAT translates private IPs to public IP]s, while NAT network is a virtual network used by VMs to access the internet through a single public IP. NAT can be used in both physical and virtual network environments, while NAT network is specific to virtual environments.
 
 ## Things I want to know more about:
-Ine: 
+
 - Difference between Intel Pro 1000 T Server and Intel Pro 1000 MT Server?
 - According to ChatGBT: the Intel PRO/1000 MT Server (82545EM) is a more advanced NIC than the Intel PRO/1000 T Server (82543GC), with better performance and more advanced features. However, the 82543GC may be a better choice for systems running older operating systems, or for those with less demanding network requirements.
+
+### Summary: This topic matters to what we're discussing because we've we started using different virtual box network settings in 201 and we'll be continuing to use them as we move forward. So far we've mainly used NAT and Bridged. 
