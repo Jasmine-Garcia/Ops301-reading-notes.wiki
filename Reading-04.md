@@ -18,7 +18,8 @@ The Promiscuous mode can be used not only for the Bridged network mode, but also
 ### What is Port Forwarding?
 - This allows Internet traffic to flow to a certain computer or application more quickly and efficiently. 
 
-Non-Question Notes:
+### Non-Question Notes:
+
 - You can edit VirtualBox network settings in the command line if you're unable to use the GUI or don't want to use it
 
 - To add a new NAT network with VBoxManage by using the command: VBoxManage natnetwork add –netname natnet1 –network “192.168.22.0/24” –enable
