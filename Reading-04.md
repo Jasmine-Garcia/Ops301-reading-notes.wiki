@@ -17,3 +17,12 @@ The Promiscuous mode can be used not only for the Bridged network mode, but also
 
 ### What is Port Forwarding?
 - This allows Internet traffic to flow to a certain computer or application more quickly and efficiently. 
+
+Non-Question Notes:
+-You can edit VirtualBox network settings in the command line if you're unable to use the GUI or don't want to use it
+
+-To add a new NAT network with VBoxManage by using the command: VBoxManage natnetwork add –netname natnet1 –network “192.168.22.0/24” –enable
+
+-To configure a VM network adapter in order to use the NAT Network mode with VBoxManage, run the following command: VBoxManage modifyvm VM_name –nic1 natnetwork
+
+- The main difference between NAT and NAT network is that NAT translates private IPs to public IP]s, while NAT network is a virtual network used by VMs to access the internet through a single public IP. NAT can be used in both physical and virtual network environments, while NAT network is specific to virtual environments.
