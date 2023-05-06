@@ -24,3 +24,7 @@
 
   3. **Extranet-based Site-to-Site:** each entity connects to the VPN and chooses what they want to make available to the other companies
     - Useful for two or more different companies that want to share certain resources but keep others private
+
+### Summary: 
+
+- This topic is important to the module we're currently going over because it can be an important step we can take as a student, in our everyday life, and for sure in our work as a cyberops professionals in the future. 
