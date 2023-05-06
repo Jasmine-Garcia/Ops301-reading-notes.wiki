@@ -10,7 +10,7 @@
 - This stands for **Transmission Control Protocol/Internet Protocol**. It is a set of standardized rules that allow computers to communicate on a network by organizing its data according to packets and given addresses.
 
 ### What are some popular reasons for using a VPN?
-- Added step of security.
+- Added step of security because it uses encryption. 
 - Flexibility in the network administration - You can manage remote locations from a central office and exercise complete control over the entire network. This gives you the flexibility to upgrade your security measures, including installing new features or updating existing software—all from one location.
 - Remote access immediately after an emergency.
 
