@@ -37,13 +37,13 @@
 - An IP address that is assigned to a host on the Inside (local) network. The address is probably not an IP address assigned by the service provider i.e., these are private IP addresses. This is the inside host seen from the inside network. 
 
 ### Inside global address
-– IP address that represents one or more inside local IP addresses to the outside world. This is the inside host as seen from the outside network. 
+- IP address that represents one or more inside local IP addresses to the outside world. This is the inside host as seen from the outside network. 
 
 ### Outside local address 
-– This is the actual IP address of the destination host in the local network after translation. 
+- This is the actual IP address of the destination host in the local network after translation. 
 
 ### Outside global address 
-– This is the outside host as seen from the outside network. It is the IP address of the outside destination host before translation. 
+- This is the outside host as seen from the outside network. It is the IP address of the outside destination host before translation. 
 
 ### Summary
 - This topic of NAT is important to the module we're discussing in class because it helps us increase our knowledge of security, routing (which has been difficult so far), and troubleshooting. It's not only useful for at home but especially for us who are preparing for a career / becoming proficient in IT.
