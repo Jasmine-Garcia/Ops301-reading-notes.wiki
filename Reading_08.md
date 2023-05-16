@@ -25,7 +25,7 @@
 - Radius stands for Remote Authentication Dial-In User Service. It's a client-server protocol and software that offers remote access servers to talk with central server to berify dial in users and let them accesss a requested system or service. 
 
 ### Research: What encryption algorithms does RADIUS use?
--According to [Oracle](https://docs.oracle.com/cd/E19957-01/805-6061/archi-19/index.html), RADIUS uses MD5, XORing with a shared secret. Although according to ChatGBT, it explains that It's important to note that the choice of encryption algorithms may vary depending on the specific RADIUS implementation, configuration, and security requirements. Organizations can choose the appropriate encryption algorithms based on their security policies and the compatibility between the RADIUS client and server components. Therefore, this can include: password encryption, TLS, IPSsec, or EAP.
+- According to [Oracle](https://docs.oracle.com/cd/E19957-01/805-6061/archi-19/index.html), RADIUS uses MD5, XORing with a shared secret. Although according to ChatGBT, it explains that It's important to note that the choice of encryption algorithms may vary depending on the specific RADIUS implementation, configuration, and security requirements. Organizations can choose the appropriate encryption algorithms based on their security policies and the compatibility between the RADIUS client and server components. Therefore, this can include: password encryption, TLS, IPSsec, or EAP.
 
 ## Things I want to know more about
 The last question, on Oracle's website, it said a shared secret..what is the shared secret..unless it's what chat GBT sort of explained. 
