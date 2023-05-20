@@ -17,7 +17,7 @@
 ### 2. What types of network devices can support network traffic mirroring?
 - Switches, routers, firewalls, and Network TAPS.
 
-###+3. How can network traffic mirroring be used for network security?
+### 3. How can network traffic mirroring be used for network security?
 - Traffic mirroring can be used for intrusion detection and prevention, network forensics, malware analysis, data loss prevention, security monitoring, user behavior analysis, and compliance and auditing. 
 
 ### 4. Are there any legal or ethical considerations when using network traffic mirroring?
