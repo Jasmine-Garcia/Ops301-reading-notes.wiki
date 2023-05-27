@@ -9,7 +9,7 @@
 
 ### 2. How does the way Windows Server receives updates differ from Windows Home and Pro?
 
--
+- According to ChatGBT, Windows Server follows a more conservative update approach, prioritizing stability and compatibility, while Windows Home and Pro focus on regular feature updates and security patches for individual users. Server administrators have more flexibility and control over updates to ensure smooth operation and minimize disruptions to critical services.
 
 ### 3. Does Windows Server have different hardware requirements than Windows Home or Pro?
 
