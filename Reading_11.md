@@ -17,4 +17,4 @@
 
 **Summary:**
 
--This topic is important to what we're learning in this module because I remember when I first saw a Windows server, I thought it was very much just regular Windows 10. But it's important to be able to make those distinctions and know the difference between the two. That way you can better serve yourself and any team you might be working with when you're looking to pin point the correct technology to use on a project. 
+- This topic is important to what we're learning in this module because I remember when I first saw a Windows server, I thought it was very much just regular Windows 10. But it's important to be able to make those distinctions and know the difference between the two. That way you can better serve yourself and any team you might be working with when you're looking to pin point the correct technology to use on a project. 
