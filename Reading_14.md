@@ -2,7 +2,7 @@
 
 # *What is Group Policy (GPO) and What Role Does It Play in Data Security?*
 
-*Group Policy is a feature of Windows that facilitates a wide variety of advanced settings that network administrators can use to control the working environment of users and computer accounts in Active Directory. It essentially provides a centralized place for administrators to manage and configure operating systems, applications, and users’ settings.
+- *Group Policy is a feature of Windows that facilitates a wide variety of advanced settings that network administrators can use to control the working environment of users and computer accounts in Active Directory. It essentially provides a centralized place for administrators to manage and configure operating systems, applications, and users’ settings.
 
 ### **What role does Group Policy play in Windows Active Directory?**
 - Group policy helps network administrators control the environment of the computer users are using. 
