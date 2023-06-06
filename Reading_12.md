@@ -28,4 +28,8 @@
 - Group policies are created by Network Administrators. Any computer that belongs to the domain will adhere to the group settings which will help override any setting the user might've specified on the PC. Therefore, the organization is managing and configuring that computer belonging to that domain remotely. There will be specific computer and user configurations set up in group policy settings. 
 
 ### **4. In what other ways can you think of that domains could be used beyond what was presented in the reading?**
+- Aside from what was presented in the reading. The other domains I'm familiar with are domains that folks might use for their personal website, blog, or email address. 
 
+### **Summary/Things I Want To Know More About:**
+
+-During these last few months, I've seen tik toks of people, unfortunately, being laid off from their tech jobs. In some of these tik toks, I noticed how they would show themselves as no longer being able to log into their work laptop anymore. Sometimes that would be the way they find out that they were let go which is really horrible..and I think a poor way of communicating termination. But after reading these articles and working on lab 11-13 AND listening to a few podcast episodes of Darknet Diaries, I now see why they might've done this from a security standpoint. I guess why question here is, was this from a security standpoint or were these companies not putting in the effort of providing an ethical termination?
