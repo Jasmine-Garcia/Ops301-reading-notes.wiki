@@ -1,6 +1,6 @@
 # Diversity & Inclusion in the Tech Industry
 
-# When Women Stopped Coding
+# *When Women Stopped Coding*
 
 ### **1. What occurred during the same time as the beginning of the decline of women in computer science?**
 
@@ -14,10 +14,12 @@
 
 ### **1. When are diversity efforts most successful?**
 
-- Diversity efforts are most successful when companies are genuinely doing it for growth and the well-being of their employees. Not when it's to check a box for HR. Therefore, after deciding that diversity matters in the company, companies need to create a strategy or SOPs for building a more diverse, inclusive company, and create an accountability plan to make sure that the strategy is actually happening and working. 
+- Diversity efforts are most successful when companies are genuinely doing it for growth and the well-being of their employees and customers. Not when it's to check a box for HR. Therefore, after deciding that diversity matters, companies need to create a strategy or SOPs for building a more diverse, inclusive company, and create an accountability plan to make sure that the strategy is actually happening and working. 
 
 ### **2. Why do diverse companies perform better?** & **3. Give an example of how a diverse company can serve a diverse user base or vise-versa.**
 
-- Diverse companies do better because diverse workers mean diverse ideas, policies, and overall a safer, empathetic space. For example, it might be less likely for a female manager of color to state something insensitive/racist during an important meeting because they know what racism feels like and would be unlikely to want to perpetuate that cycle. Another example that can be used is that having more Black doctors in healthcare is likely to improve the quality of doctor visits for Black folks because oftentimes Black folks continue to face biases in healthcare. For example, statistically, their health concerns or pain is more likely to be dismissed as mentioned in this article - https://capitalbnews.org/black-women-pain/ 
+- Diverse companies do better because diverse workers mean diverse ideas, policies, and overall a safer, empathetic space. For example, it might be less likely for a female manager of color to state something insensitive or racist during an important meeting because they know what racism feels like and would be unlikely to want to perpetuate that cycle. 
+
+- Another example that can be used is that having more Black doctors in healthcare is likely to improve the quality of doctor visits and overall well-being for Black folks because oftentimes Black folks continue to face unjust biases in healthcare. For example, statistically, their health concerns or pain is more likely to be dismissed when compared to their white counterparts as mentioned in this article - https://capitalbnews.org/black-women-pain/ 
 
 - Overall, this can be compared to several different scenarios which makes this even more upsetting but I think different companies and industries can decrease the amount of trauma and lawsuits folks need to go through by making sure there is a more diverse workforce. 
