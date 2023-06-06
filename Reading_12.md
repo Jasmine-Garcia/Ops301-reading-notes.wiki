@@ -1,14 +1,15 @@
 # Domain Controller
 
-# What is a Windows Domain and How Does It Affect My PC?
+_# What is a Windows Domain and How Does It Affect My PC?_
 
-**1. Explain the role of a Domain Controller?**
+### **1. Explain the role of a Domain Controller?**
 - A domain controller is a server that assists with a Windows Server's operating system. It mainly manages and controls access to a network.
 
-**2. What is the benefit of being able to login with the same username and password on any computer joined to the domain? What are the security risks?**
+### **2. What is the benefit of being able to login with the same username and password on any computer joined to the domain? What are the security risks?**
 - The benefit is allowing businesses or schools to flexibly/remotely manage computers they provide to their employees or students since the computers are managed by the domain controller and not the own local user accounts. If there are any worries of a user making any adjustments, network admins can override any local settings by changing group policy settings.
 
-According to ChatGBT, there are 7 security risks to consider:
+### **According to ChatGBT, there are 7 security risks to consider:**
+
 - **Domain Credential Compromise** which is when an attacker gains illegal access to domain credentials and as a result take over multiple resources within the domain, compromising confidential information.
 
 - **Pass-the-Hash Attacks** happens when user information is stored in the form of hashes. Attackers who gain access to these hashes can use  Pass-the-Hash to authenticate themselves as legitimate users and escalate their privileges.
@@ -23,5 +24,5 @@ According to ChatGBT, there are 7 security risks to consider:
 
 - **Domain Enumeration** happens when attackers can perform reconnaissance activities to gather information about the domain structure, user accounts, and network resources. This information can be used to plan targeted attacks or exploit vulnerabilities within the domain environment.
 
-**3. Describe how group policies are used in domains?**
-**4. In what other ways can you think of that domains could be used beyond what was presented in the reading?**
+### **3. Describe how group policies are used in domains?**
+### **4. In what other ways can you think of that domains could be used beyond what was presented in the reading?**
