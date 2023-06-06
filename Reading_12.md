@@ -1,6 +1,6 @@
 # Domain Controller
 
-_# What is a Windows Domain and How Does It Affect My PC?_
+# *What is a Windows Domain and How Does It Affect My PC?*
 
 ### **1. Explain the role of a Domain Controller?**
 - A domain controller is a server that assists with a Windows Server's operating system. It mainly manages and controls access to a network.
