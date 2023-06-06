@@ -25,4 +25,7 @@
 - **Domain Enumeration** happens when attackers can perform reconnaissance activities to gather information about the domain structure, user accounts, and network resources. This information can be used to plan targeted attacks or exploit vulnerabilities within the domain environment.
 
 ### **3. Describe how group policies are used in domains?**
+- Group policies are created by Network Administrators. Any computer that belongs to the domain will adhere to the group settings which will help override any setting the user might've specified on the PC. Therefore, the organization is managing and configuring that computer belonging to that domain remotely. There will be specific computer and user configurations set up in group policy settings. 
+
 ### **4. In what other ways can you think of that domains could be used beyond what was presented in the reading?**
+
